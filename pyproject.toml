@@ -1,5 +1,5 @@
 [project]
 name = "pdf-watermark-cli"
-version = "0.8.3"
+version = "0.9.4"
 description = "Batch PDF stamper and metadata sanitizer for document pipelines"
 requires-python = ">=3.11"
