@@ -1,3 +1,3 @@
 """Package PDF_Watermark_CLI."""
 
-__version__ = "0.9.4"
+__version__ = "0.9.0"
